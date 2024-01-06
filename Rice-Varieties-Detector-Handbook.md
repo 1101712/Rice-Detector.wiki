@@ -33,12 +33,22 @@ To explore this aspect further, please visit the project at [GitHub Project: Epi
 
 ### Project Considerations include:
 
-Business Requirement 1:  
-- Analyzing average and variability images for each rice variety.
-- Investigating the differences between the varieties.
-- Creating image montages to showcase the diversity within each variety.  
+**Business Requirement 1: Visual Analysis of Rice Varieties**  
 
-Business Requirement 2:  
-- Developing a Neural Network-based ML system for precise classification.
-- Addressing file size limitations for GitHub and deployment platforms.
-- Dashboard Expectations encompass a comprehensive array of features, including a project summary, a visualizer for rice varieties, a detector with image upload and report download capabilities, a section dedicated to hypothesis and validation, and a technical page displaying model performance metrics in detail.
+- Analyzing average and variability images for each rice variety to identify distinct features.  
+- Investigating differences between the varieties through comparative studies.  
+- Creating image montages to showcase the diversity within each variety, enhancing visual understanding.  
+
+**Business Requirement 2: Machine Learning Model Development**
+- Developing a Neural Network-based ML system for precise classification, tailored to accurately identify each of the five rice varieties.  
+- Addressing file size limitations for GitHub and deployment platforms, ensuring smooth operation and accessibility.  
+
+**Business Requirement 3: Scalability and Adaptability**
+
+- Ensuring the model's scalability to handle large datasets efficiently without compromising performance.  
+- Adapting the model for potential application to other grain types or similar classification tasks, increasing its utility.  
+
+**Business Requirement 4: Performance Metrics**  
+
+- Setting performance goals, such as achieving an accuracy of over 95%, to meet the client's high standards for precision.
+- Implementing regular performance evaluations to maintain and improve the model's accuracy and efficiency over time.

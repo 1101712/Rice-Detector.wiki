@@ -1,7 +1,5 @@
 ![Logo](outputs/v2/images_readme/logo.jpg)
 # Rice varieties detector
 
-Welcome to the Rice-Detector wiki!
-
 - [Business understanding interview](https://github.com/1101712/Rice-Detector/wiki/Business-understanding-interview)
 - [Rice Varieties Detector Handbook](https://github.com/1101712/Rice-Detector/wiki/Rice-Varieties-Detector-Handbook)

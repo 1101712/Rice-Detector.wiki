@@ -1,6 +1,6 @@
-Interviewer: Could you tell us about your company and the challenges you're facing?
+*Interviewer*: Could you tell us about your company and the challenges you're facing?
 
-Client: We are a global food processing company, specializing in rice-based products. One of out primary challenges is efficiently categorizing different rice varieties like Arborio, Basmati, Ipsala, Jasmine, and Karacadag. Visually, these varieties are quite similar, yet they significantly differ in cooking characteristics and market value.
+*Client*: We are a global food processing company, specializing in rice-based products. One of out primary challenges is efficiently categorizing different rice varieties like Arborio, Basmati, Ipsala, Jasmine, and Karacadag. Visually, these varieties are quite similar, yet they significantly differ in cooking characteristics and market value.
 
 Interviewer: How critical is accurate classification for your business?
 

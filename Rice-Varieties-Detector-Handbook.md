@@ -39,20 +39,20 @@ To explore this aspect further, please visit the project at [GitHub Project: Epi
 - Investigating differences between the varieties through comparative studies.  
 - Creating image montages to showcase the diversity within each variety, enhancing visual understanding.  
 
-**Business Requirement 2: Machine Learning Model Development**
+**Business Requirement 2: Machine Learning Model Development and Performance Metrics**
 - Developing a Neural Network-based ML system for precise classification, tailored to accurately identify each of the five rice varieties.  
 - Addressing file size limitations for GitHub and deployment platforms, ensuring smooth operation and accessibility.  
+- Setting performance goals, such as achieving an accuracy of over 95%, to meet the client's high standards for precision.
+- Implementing regular performance evaluations to maintain and improve the model's accuracy and efficiency over time.  
 
 **Business Requirement 3: Reporting**
 
 - Generating detailed prediction reports for each analyzed rice image, providing insights into the classification results. These reports are crucial for quality control and product categorization, enhancing the client's decision-making process.  
 
-**Business Requirement 3: Scalability and Adaptability**  
+**Business Requirement 4: Scalability and Adaptability**  
 
 - Ensuring the model's scalability to handle large datasets efficiently without compromising performance.  
 - Adapting the model for potential application to other grain types or similar classification tasks, increasing its utility.  
 
-**Business Requirement 4: Performance Metrics**  
-
-- Setting performance goals, such as achieving an accuracy of over 95%, to meet the client's high standards for precision.
-- Implementing regular performance evaluations to maintain and improve the model's accuracy and efficiency over time.
+**Business Requirement 5: A user-friendly interface that allows for easy uploading of rice images and retrieval of prediction reports.**  
+- Create the Rice Varieties Detector with image upload and prediction report download capabilities.

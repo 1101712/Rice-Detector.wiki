@@ -4,4 +4,4 @@
 Welcome to the Rice-Detector wiki!
 
 - [Business understanding interview](https://github.com/1101712/Rice-Detector/wiki/Business-understanding-interview)
-- [Page 2](URL-адрес страницы 2)
+- [Rice Varieties Detector Handbook](https://github.com/1101712/Rice-Detector/wiki/Rice-Varieties-Detector-Handbook)

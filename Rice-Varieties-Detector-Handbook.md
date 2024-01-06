@@ -43,8 +43,9 @@ To explore this aspect further, please visit the project at [GitHub Project: Epi
 - Developing a Neural Network-based ML system for precise classification, tailored to accurately identify each of the five rice varieties.  
 - Addressing file size limitations for GitHub and deployment platforms, ensuring smooth operation and accessibility.  
 
-**Business Requirement 3: Scalability and Adaptability**
+**Business Requirement 3: Reporting, Scalability and Adaptability**
 
+- Generating detailed prediction reports for each analyzed rice image, providing insights into the classification results. These reports are crucial for quality control and product categorization, enhancing the client's decision-making process.  
 - Ensuring the model's scalability to handle large datasets efficiently without compromising performance.  
 - Adapting the model for potential application to other grain types or similar classification tasks, increasing its utility.  
 

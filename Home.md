@@ -3,5 +3,5 @@
 
 Welcome to the Rice-Detector wiki!
 
-- [Page 1](https://github.com/1101712/Rice-Detector/wiki/Business-understanding-interview)
+- [Business understanding interview](https://github.com/1101712/Rice-Detector/wiki/Business-understanding-interview)
 - [Page 2](URL-адрес страницы 2)

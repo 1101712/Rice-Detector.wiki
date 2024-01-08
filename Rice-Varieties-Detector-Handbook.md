@@ -54,5 +54,5 @@ To explore this aspect further, please visit the project at [GitHub Project: Epi
 - Ensuring the model's scalability to handle large datasets efficiently without compromising performance.  
 - Adapting the model for potential application to other grain types or similar classification tasks, increasing its utility.  
 
-**Business Requirement 5: A user-friendly interface that allows for easy uploading of rice images and retrieval of prediction reports.**  
+**Business Requirement 5: A user-friendly interface that allows for easy uploading of rice images and retrieval of prediction reports**  
 - Create the Rice Varieties Detector with image upload and prediction report download capabilities.

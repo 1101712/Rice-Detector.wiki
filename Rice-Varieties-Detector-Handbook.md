@@ -16,7 +16,7 @@ To meet the client's requirements, a dashboard has been developed using Streamli
 
 ### Outcome
 The successful outcome of this project is defined by two main criteria: 
-- the ability to visually differentiate the five rice varieties and the development of a machine learning model that predicts the rice variety with an accuracy exceeding 95%.  
+- The ability to visually differentiate the five rice varieties and the development of a machine learning model that predicts the rice variety with an accuracy exceeding 95%.  
 - This model is also designed to be adaptable for potential application to other types of grains.  
 
 The project encompasses various stages, including data collection and preparation, model development and training, dashboard design and implementation, and ensuring the model's adaptability and scalability.
